@@ -1,0 +1,21 @@
+{
+  "full_name": "Nitish Prasad",
+  "name": "Nitish",
+  "current_role": "Data Scientist",
+  "location": "Pune, India",
+  "email": "nitishprasad15@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/nitishprasad15/",
+  "specialties": [
+    "Data Science",
+    "Machine Leanring",
+    "Artificial Intelligence"
+  ],
+  "years_experience": 10,
+  "education": [
+    {
+      "degree": "MBA",
+      "institution": "University of Pune",
+      "year": "2020"
+    }
+  ]
+}
